@@ -1,137 +1,140 @@
-🍽️ Thar Rasoi – Restaurant Management System
+# 🍽️ Thar Rasoi – Restaurant Management System  
+**Assembly Language (EMU 8086)**
 
-Assembly Language (EMU 8086)
+---
 
-📌 Description
+## 📌 Description
 
-Thar Rasoi Restaurant Management System ek menu-driven console application hai jo 8086 Assembly Language me develop ki gayi hai using EMU 8086.
+**Thar Rasoi – Restaurant Management System** is a menu-driven console application developed in **8086 Assembly Language** using **EMU 8086**.  
+This project simulates a real-world restaurant billing system using low-level programming concepts and DOS interrupts.
 
-Is project me user:
+The system allows the user to:
+- Select **Breakfast, Lunch, or Dinner**
+- Choose food items
+- Enter quantity
+- Automatically calculate the total bill
+- Generate a bill file (`BILL.TXT`)
 
-Breakfast, Lunch ya Dinner menu select karta hai
+---
 
-Food item choose karta hai
+## 🎯 Project Objectives
 
-Quantity enter karta hai
+- Practical implementation of **8086 Assembly Language**
+- Menu-based program design
+- Billing calculation logic
+- Use of **DOS interrupts**
+- File handling (create & write)
+- Proper use of **procedures and macros**
 
-Automatic total bill calculate hota hai
+---
 
-Bill file (BILL.TXT) generate hoti hai
+## 🛠️ Tools & Technologies
 
-Ye project real-world restaurant billing system ko low-level programming ke zariye implement karta hai.
+| Component | Details |
+|---------|--------|
+| Language | 8086 Assembly Language |
+| Emulator | EMU 8086 |
+| OS Services | DOS Interrupts (INT 21H, INT 10H) |
+| File Handling | `BILL.TXT` |
 
-🎯 Project Objectives
+---
 
-8086 Assembly Language ka practical use
+## 📋 Features
 
-Menu-based program design
+- Main Menu (Breakfast / Lunch / Dinner)
+- Multiple food items with fixed prices
+- Quantity input system
+- Automatic bill calculation
+- Bill display on screen
+- Bill file generation (`BILL.TXT`)
+- Error handling for invalid input
+- Clean screen with ASCII logo
+- Exit with thank-you message
 
-Billing calculation logic
+---
 
-DOS interrupts ka use
+## 📂 Menu Categories
 
-File handling (create & write)
+### 🍳 Breakfast Menu
+- Aloo Paratha  
+- Lachha Paratha  
+- Paneer Paratha  
+- Vegetable Sandwich  
+- Halwa Puri  
+- Lassi  
+- Chai  
+- Coffee  
 
-Procedures & macros ka proper use
+### 🍛 Lunch Menu
+- Roti  
+- Naan  
+- Bajra Roti  
+- Mixed Sabzi  
+- Dal  
+- Rice  
+- Raita  
 
-🛠️ Tools & Technologies
+### 🍽️ Dinner Menu
+- Roti  
+- Naan  
+- Aloo Sabzi  
+- Bhindi Sabzi  
+- Kofta Sabzi  
+- Khichdi  
+- Thari Kuri  
+- Raita  
 
-Language: Assembly Language (8086)
+---
 
-Emulator: EMU 8086
+## 🧠 Concepts Used
 
-OS Services: DOS Interrupts (INT 21H, INT 10H)
+- Macros for code reusability
+- Procedures for modular programming
+- Registers and arithmetic operations
+- ASCII to numeric conversion
+- DOS interrupts for input/output
+- File creation and writing
 
-File Handling: BILL.TXT
+---
 
-📋 Features
-
-Main Menu (Breakfast / Lunch / Dinner)
-
-Multiple food items with fixed prices
-
-Quantity input system
-
-Automatic bill calculation
-
-Bill display on screen
-
-Bill file generation
-
-Error handling for invalid input
-
-Clean screen & ASCII logo
-
-Exit with thank-you message
-
-📂 Menu Categories
-🍳 Breakfast Menu
-
-Aloo Paratha
-
-Lachha Paratha
-
-Paneer Paratha
-
-Vegetable Sandwich
-
-Halwa Puri
-
-Lassi, Chai, Coffee
-
-🍛 Lunch Menu
-
-Roti, Naan, Bajra Roti
-
-Mixed Sabzi, Dal
-
-Rice, Raita
-
-🍽️ Dinner Menu
-
-Roti, Naan
-
-Aloo / Bhindi / Kofta Sabzi
-
-Khichdi, Thari Kuri
-
-Raita
-
-🧠 Concepts Used
-
-Macros for code reuse
-
-Procedures for modular programming
-
-Registers & arithmetic operations
-
-ASCII conversion for output
-
-DOS interrupts for I/O
-
-File creation & writing
-
-📁 Project Structure
 Thar-Rasoi/
 │
-├── TharRasoi.asm   # Main assembly source file
-├── BILL.TXT        # Generated bill file
-└── README.md       # Project documentation
+├── TharRasoi.asm # Main assembly source file
+├── BILL.TXT # Auto-generated bill file
+└── README.md # Project documentation
 
-▶️ How to Run
 
-Open EMU 8086
+---
 
-Load TharRasoi.asm
+## ▶️ How to Run
 
-Assemble & Run
+1. Open **EMU 8086**
+2. Load `TharRasoi.asm`
+3. Assemble & Run the program
+4. Follow the on-screen menu instructions
+5. Bill will be generated as `BILL.TXT`
 
-Follow on-screen menu
+---
 
-Bill will be generated as BILL.TXT
+## ⚠️ Notes
+
+- `BILL.TXT` is generated automatically during runtime  
+- Do **not** upload `BILL.TXT` to GitHub  
+- This project is intended for **educational purposes**
+
+---
 
 👨‍💻 Author
 
-Duroop Kumar
-Software Engineering Student
-Assembly Language | EMU 8086
+**Duroop Kumar**  
+Software Engineering Student  
+Assembly Language | EMU 8086  
+
+---
+
+📜 License
+
+This project is for **educational use only**.
+
+
+## 📁 Project Structure
